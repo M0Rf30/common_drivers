@@ -1,0 +1,15 @@
+// SPDX-License-Identifier: (GPL-2.0+ OR MIT)
+/*
+ * Copyright (c) 2026 CoreELEC
+ * X96 M200A / Amlogic S7D S905A BM221 — 4 GB DDR4 variant
+ */
+
+#include "s7d_s905a_bm221_2g.dts"
+
+/ {
+	coreelec-dt-id = "s7d_s905a_bm221_4g";
+
+	memory@00000000 {
+		linux,usable-memory = <0x0 0x0 0x0 0xf0000000>;
+	};
+};
